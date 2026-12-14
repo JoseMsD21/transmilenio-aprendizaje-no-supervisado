@@ -1,0 +1,7 @@
+columna,tipo,descripcion,origen_del_dato
+fecha,fecha AAAA-MM-DD,"Día (2-feb a 1-mar de 2026, 28 días)",Simulado
+dia_semana,entero 0-6,0 = lunes ... 6 = domingo,Derivado
+fin_de_semana,0/1,1 si es sábado o domingo,Derivado
+estacion,texto,Estación de la red de 69 estaciones (Actividad 2),Red de la Actividad 2
+hora,entero 5-22,Hora de la validación,Simulado
+entradas,entero,"Número de validaciones (entradas) en esa estación, día y hora",Simulado (Poisson)

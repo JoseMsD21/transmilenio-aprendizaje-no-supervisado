@@ -1,0 +1,70 @@
+estacion,troncales,carrera_aprox,calle_aprox,es_portal,es_intercambio,zona,tipo_oculto
+7 de Agosto,e,30,66,0,0,norte,mixta
+Alcala,b,24,136,0,0,norte,residencial
+Avenida 39,a,14,39,0,0,centro,laboral
+Avenida 68,d,68,80,0,0,norte,residencial
+Avenida Cali,d,86,80,0,0,norte,residencial
+Avenida Chile,e,30,72,0,0,norte,laboral
+Avenida El Dorado,e,30,26,0,0,centro,laboral
+Avenida Jimenez,a|f,14,13,0,1,centro,portal_intercambio
+Boyaca,d,72,80,0,0,norte,residencial
+CAD,e,30,24,0,0,centro,laboral
+Calle 100,b,20,100,0,0,norte,laboral
+Calle 106,b,21,106,0,0,norte,laboral
+Calle 127,b,23,127,0,0,norte,mixta
+Calle 142,b,24,142,0,0,norte,residencial
+Calle 146,b,25,146,0,0,norte,residencial
+Calle 161,b,26,161,0,0,norte,residencial
+Calle 187,b,28,187,0,0,norte,residencial
+Calle 19,a,14,19,0,0,centro,laboral
+Calle 22,a,14,22,0,0,centro,laboral
+Calle 26,a,14,26,0,0,centro,laboral
+Calle 34,a,14,34,0,0,centro,laboral
+Calle 40 Sur,h,12,-40,0,0,sur,residencial
+Calle 45,a,14,45,0,0,centro,mixta
+Calle 57,a,14,57,0,0,norte,laboral
+Calle 63,a,14,63,0,0,norte,laboral
+Calle 72,a,14,72,0,0,norte,laboral
+Calle 76,a,15,76,0,0,norte,laboral
+Calle 85,b,18,85,0,0,norte,laboral
+Campin,e,30,57,0,0,norte,mixta
+Carrera 47,d,47,80,0,0,norte,mixta
+Carrera 53,d,53,80,0,0,norte,mixta
+Carrera 90,d,90,80,0,0,norte,residencial
+Consuelo,h,12,-53,0,0,sur,residencial
+Danubio,h,3,-64,0,0,sur,residencial
+Escuela Militar,d,38,80,0,0,norte,mixta
+Ferias,d,69,80,0,0,norte,residencial
+Flores,a,14,67,0,0,norte,laboral
+Fucha,h,11,-11,0,0,sur,residencial
+Granja Carrera 77,d,77,80,0,0,norte,residencial
+Heroes,a|b|d|e,18,80,0,1,norte,portal_intercambio
+Hortua,h,12,-1,0,0,sur,residencial
+Hospital,a|h,13,1,0,1,centro,portal_intercambio
+La Castellana,e,35,95,0,0,norte,mixta
+Marly,a,14,50,0,0,norte,mixta
+Mazuren,b,25,151,0,0,norte,residencial
+Minuto de Dios,d,74,80,0,0,norte,residencial
+Molinos,h,8,-56,0,0,sur,residencial
+Movistar Arena,e,30,63,0,0,norte,mixta
+NQS Calle 75,e,30,75,0,0,norte,mixta
+Narino,h,12,-8,0,0,sur,residencial
+Olaya,h,12,-24,0,0,sur,residencial
+Paloquemao,e,30,19,0,0,centro,laboral
+Pepe Sierra,b,22,116,0,0,norte,laboral
+Polo,d,25,80,0,0,norte,mixta
+Portal de Usme,h,1,-72,1,0,sur,portal_intercambio
+Portal de la 80,d,100,80,1,0,norte,portal_intercambio
+Portal del Norte,b,27,174,1,0,norte,portal_intercambio
+Prado,b,23,130,0,0,norte,residencial
+Quirigua,d,94,80,0,0,norte,residencial
+Quiroga,h,12,-31,0,0,sur,residencial
+Restrepo,h,12,-17,0,0,sur,residencial
+Ricaurte,e|f,30,10,0,1,centro,portal_intercambio
+Santa Lucia,h,13,-45,0,0,sur,residencial
+Socorro,h,13,-49,0,0,sur,residencial
+Tercer Milenio,a,14,8,0,0,centro,laboral
+Terminal,b,28,192,0,0,norte,mixta
+Toberin,b,26,166,0,0,norte,residencial
+Universidad Nacional,e,30,45,0,0,centro,mixta
+Virrey,b,19,88,0,0,norte,laboral
