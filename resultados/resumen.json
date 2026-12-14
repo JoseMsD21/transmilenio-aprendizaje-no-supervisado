@@ -1,0 +1,81 @@
+{
+  "k": 4,
+  "n_estaciones": 69,
+  "n_variables": 20,
+  "evaluacion_k": [
+    {
+      "k": 2,
+      "inercia": 668.0149,
+      "silueta": 0.465
+    },
+    {
+      "k": 3,
+      "inercia": 387.2191,
+      "silueta": 0.5245
+    },
+    {
+      "k": 4,
+      "inercia": 300.6418,
+      "silueta": 0.4711
+    },
+    {
+      "k": 5,
+      "inercia": 278.9642,
+      "silueta": 0.3642
+    },
+    {
+      "k": 6,
+      "inercia": 263.975,
+      "silueta": 0.2231
+    },
+    {
+      "k": 7,
+      "inercia": 247.2206,
+      "silueta": 0.1537
+    },
+    {
+      "k": 8,
+      "inercia": 237.291,
+      "silueta": 0.2702
+    }
+  ],
+  "grupos": {
+    "Portales e intercambios (alta demanda, dos picos)": 7,
+    "Destinos laborales (pico de la tarde)": 20,
+    "Mixtas o universitarias (demanda repartida)": 14,
+    "Residenciales (pico de la mañana)": 28
+  },
+  "ARI_kmeans_vs_jerarquico": 1.0,
+  "ARI_kmeans_vs_tipo_oculto": 1.0,
+  "ARI_jerarquico_vs_tipo_oculto": 1.0,
+  "tabla_cruzada": {
+    "Destinos laborales (pico de la tarde)": {
+      "laboral": 20,
+      "mixta": 0,
+      "portal_intercambio": 0,
+      "residencial": 0
+    },
+    "Mixtas o universitarias (demanda repartida)": {
+      "laboral": 0,
+      "mixta": 14,
+      "portal_intercambio": 0,
+      "residencial": 0
+    },
+    "Portales e intercambios (alta demanda, dos picos)": {
+      "laboral": 0,
+      "mixta": 0,
+      "portal_intercambio": 7,
+      "residencial": 0
+    },
+    "Residenciales (pico de la mañana)": {
+      "laboral": 0,
+      "mixta": 0,
+      "portal_intercambio": 0,
+      "residencial": 28
+    }
+  },
+  "varianza_pca_2d": [
+    0.5571,
+    0.2027
+  ]
+}
